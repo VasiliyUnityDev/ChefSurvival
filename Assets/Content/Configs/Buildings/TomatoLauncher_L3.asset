@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 378c4040e23590346a1908c3fe60940c, type: 3}
+  m_Name: TomatoLauncher_L3
+  m_EditorClassIdentifier: 
+  range: 13
+  fireInterval: 1.6
+  damage: 480
+  projectileSpeed: 12
+  projectilePrefab: {fileID: 4853587525624397821, guid: d8c35cdefd8a9f5468ff2ecc6694be2b,
+    type: 3}
+  pellets: 1
+  spreadAngle: 0
+  spreadJitter: 0
+  shotSounds:
+  - {fileID: 8300000, guid: a9086e711bd0bdd4cb86d7a392f21afa, type: 3}
+  - {fileID: 8300000, guid: 3a682b7d2a2240e4b8f6215b17103583, type: 3}
+  - {fileID: 8300000, guid: ce8866d64bc656d4faf51fea01494be5, type: 3}
+  shotVolume: 0.7
+  critChance: 0
+  critMultiplier: 2.5

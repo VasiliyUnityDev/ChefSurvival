@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d97fa9b6fcf8fcb40b901df4cf4fcde3, type: 3}
+  m_Name: OilTrail
+  m_EditorClassIdentifier: 
+  displayName: Oil Trail
+  summary: 'The chef spills oil while running: enemies slip, slow down and take damage.'
+  levelDescriptions:
+  - 'Oil while running: -30% enemy speed and 60 damage per second, puddles last 3
+    s'
+  - More frequent puddles, -35% speed, 90 damage/s, 3.5 s
+  - More frequent and bigger puddles, -40% speed, 120 damage/s
+  - More frequent puddles, -45% speed, 160 damage/s, 4.5 s
+  - More frequent puddles, -50% speed, 200 damage/s, 5 s
+  color: {r: 1, g: 0.85, b: 0.35, a: 1}
+  icon: {fileID: 21300000, guid: a0cb538a7e26d144480d6f6937b118bf, type: 3}
+  weight: 1
+  rivals: []
+  dropDistance:
+  - 4.5
+  - 4
+  - 3.4
+  - 2.8
+  - 2.2
+  lifetime:
+  - 3
+  - 3.5
+  - 4
+  - 4.5
+  - 5
+  radius:
+  - 1.1
+  - 1.25
+  - 1.4
+  - 1.55
+  - 1.7
+  damagePerSecond:
+  - 60
+  - 90
+  - 120
+  - 160
+  - 200
+  slow:
+  - 0.3
+  - 0.35
+  - 0.4
+  - 0.45
+  - 0.5
+  prefab: {fileID: 7619333745849070298, guid: f3d274bdc97eaba4e934662e68887b66, type: 3}

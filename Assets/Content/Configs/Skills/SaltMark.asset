@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cb321b360cccac43bdaa8c2f9bdcbff, type: 3}
+  m_Name: SaltMark
+  m_EditorClassIdentifier: 
+  displayName: Salt on the Tail
+  summary: The chef marks enemies with salt - turrets and skills hit them harder.
+  levelDescriptions:
+  - 'A chef hit marks the enemy for 3 s: turrets and skills deal 30% more damage
+    to it'
+  - +40% damage to marked, 3.5 s
+  - +55% damage, 4 s
+  - +70% damage, 4.5 s
+  - +90% damage, 5 s
+  color: {r: 0.95, g: 0.95, b: 1, a: 1}
+  icon: {fileID: 21300000, guid: 4613f12f8b5404547a53bd0ea25d052e, type: 3}
+  weight: 1
+  rivals: []
+  duration:
+  - 3
+  - 3.5
+  - 4
+  - 4.5
+  - 5
+  bonusDamage:
+  - 0.3
+  - 0.4
+  - 0.55
+  - 0.7
+  - 0.9
+  markPrefab: {fileID: 5638966943870529289, guid: f12c9082b74cb29448cb75688f78fc93,
+    type: 3}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9c322b770338d74a888cd89a93a20ec, type: 3}
+  m_Name: CashRegister
+  m_EditorClassIdentifier: 
+  displayName: Cash Register
+  description: Brings in revenue every morning.
+  levelDescriptions:
+  - +3 coins every morning
+  - +5 coins every morning
+  - +8 coins every morning
+  icon: {fileID: 21300000, guid: 67baa8126bde4284ea3afa1de1359f48, type: 3}
+  color: {r: 0.95, g: 0.78, b: 0.3, a: 1}
+  prefab: {fileID: 7787678623270567525, guid: f8cd898eb09259a42ad50fdd1c55f3a3, type: 3}
+  ruinPrefab: {fileID: 0}
+  levelCosts: 020000000400000006000000
+  maxHealth:
+  - 200
+  - 280
+  - 380
+  coinsPerMorning: 030000000500000008000000
+  coinPrefab: {fileID: 9121115873880154720, guid: e70b9d4ff1a4ca54b88bde26dd515d66,
+    type: 3}
+  coinPieces: 3
+  dropRadius: 2.2

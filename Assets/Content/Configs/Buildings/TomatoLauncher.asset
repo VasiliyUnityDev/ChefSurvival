@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5764a190f6ee33e4fba0bcc3e312b258, type: 3}
+  m_Name: TomatoLauncher
+  m_EditorClassIdentifier: 
+  displayName: Tomato Mortar
+  description: Slowly lobs tomatoes that hit an area.
+  levelDescriptions:
+  - 220 area damage every 2.2 s, range 11 m
+  - 330 damage every 1.9 s, range 12 m
+  - 480 damage every 1.6 s, range 13 m
+  icon: {fileID: 21300000, guid: 53883661967d7754e970dc10cae7b1cf, type: 3}
+  color: {r: 1, g: 0.5, b: 0.2, a: 1}
+  prefab: {fileID: 3719806723968525065, guid: 03ccb26d208388c42908c880e87c4776, type: 3}
+  ruinPrefab: {fileID: 8624349994465240871, guid: 5647235997dfdc644b3a4471ef1ba796,
+    type: 3}
+  levelCosts: 060000000a0000000f000000
+  maxHealth:
+  - 300
+  - 420
+  - 600
+  levels:
+  - {fileID: 11400000, guid: c08b2a9a16ededd44a3359d853963107, type: 2}
+  - {fileID: 11400000, guid: f9c3c898479e5ba4eb06ff007d049be4, type: 2}
+  - {fileID: 11400000, guid: cf49d4f4c059fc74d91a0991a4849d1b, type: 2}

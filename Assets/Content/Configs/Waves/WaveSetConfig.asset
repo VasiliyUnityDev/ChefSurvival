@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f37837ab60b2ba147859cd8e4091ed7f, type: 3}
+  m_Name: WaveSetConfig
+  m_EditorClassIdentifier: 
+  spawnRadius: 27
+  directionSpread: 18
+  waves:
+  - groups:
+    - enemyPrefab: {fileID: 4564253289836816925, guid: 45109250e64ce034daa15ac92cd17433,
+        type: 3}
+      count: 57
+      spawnLast: 0
+    spawnInterval: 0.55
+    batchSize: 2
+    directions: 1
+    isBoss: 0
+  - groups:
+    - enemyPrefab: {fileID: 4564253289836816925, guid: 45109250e64ce034daa15ac92cd17433,
+        type: 3}
+      count: 60
+      spawnLast: 0
+    - enemyPrefab: {fileID: 221730249603791709, guid: f362f000b81f6b74185b0346ec8a395a,
+        type: 3}
+      count: 20
+      spawnLast: 0
+    - enemyPrefab: {fileID: 326077663342495941, guid: fd4b057496952604aa3b2a864d9bc71a,
+        type: 3}
+      count: 1
+      spawnLast: 0
+    spawnInterval: 0.45
+    batchSize: 3
+    directions: 1
+    isBoss: 0
+  - groups:
+    - enemyPrefab: {fileID: 4564253289836816925, guid: 45109250e64ce034daa15ac92cd17433,
+        type: 3}
+      count: 70
+      spawnLast: 0
+    - enemyPrefab: {fileID: 221730249603791709, guid: f362f000b81f6b74185b0346ec8a395a,
+        type: 3}
+      count: 25
+      spawnLast: 0
+    - enemyPrefab: {fileID: 326077663342495941, guid: fd4b057496952604aa3b2a864d9bc71a,
+        type: 3}
+      count: 3
+      spawnLast: 0
+    - enemyPrefab: {fileID: 326077663342495941, guid: 84110d18846014344aa85f22e4aab6e0,
+        type: 3}
+      count: 1
+      spawnLast: 1
+    spawnInterval: 0.4
+    batchSize: 3
+    directions: 1
+    isBoss: 1

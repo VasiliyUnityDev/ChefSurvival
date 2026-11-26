@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f4e688ea9f0efe4487addb117cd8e30, type: 3}
+  m_Name: BossRatConfig
+  m_EditorClassIdentifier: 
+  maxHealth: 9000
+  moveSpeed: 1.2
+  turnSpeed: 540
+  aggroRadius: 2.5
+  huntsPlayer: 0
+  wideTargetRadius: 0.8
+  slotSpread: 70
+  stopDistance: 1
+  freezeResistance: 0.7
+  attackInterval: 1.6
+  attackDamage: 70
+  hitDelay: 0.3
+  attackReach: 0.6
+  coinReward: 0
+  xpReward: 20
+  volleyInterval: {x: 5, y: 7}
+  firstVolleyDelay: 3
+  shotsPerVolley: 3
+  windup: 0.5
+  shotGap: 0.23
+  volleyDuration: 1.5
+  volleyRange: 9
+  randomRange: {x: 2.5, y: 5.5}
+  aimSpread: 1
+  acidDamage: 40
+  acidSpeed: 6
+  acidMask:
+    serializedVersion: 2
+    m_Bits: 257

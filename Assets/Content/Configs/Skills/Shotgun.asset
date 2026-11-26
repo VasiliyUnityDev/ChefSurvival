@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3922196a2c3de1043b6567b35327ad85, type: 3}
+  m_Name: Shotgun
+  m_EditorClassIdentifier: 
+  displayName: Shotgun
+  summary: 'The chef swaps the pistol for a sawn-off: a fan of buckshot into the
+    crowd. The weapon choice is permanent'
+  levelDescriptions:
+  - 'Sawn-off instead of the pistol: 5 pellets in a fan. Instead of the second pistol'
+  - Fire rate +20%
+  - Fire rate +40%
+  - Fire rate +60%
+  - Fire rate +85%
+  color: {r: 0.85, g: 0.45, b: 0.3, a: 1}
+  icon: {fileID: 21300000, guid: b6d902bdc1cd75f49a8de045783c19a8, type: 3}
+  weight: 1
+  rivals:
+  - {fileID: 11400000, guid: 5088295269d7bf745bc77c819d31fb10, type: 2}
+  fireRate:
+  - 1
+  - 1.2
+  - 1.4
+  - 1.6
+  - 1.85
+  shooter: {fileID: 11400000, guid: 5774b6d8b7cb8c4408763c7d41ccba6c, type: 2}
+  weaponPrefab: {fileID: 7592422332895890477, guid: f8a66f924f1ef114ea1edb9066c7aa4d,
+    type: 3}

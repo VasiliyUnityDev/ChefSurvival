@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 378c4040e23590346a1908c3fe60940c, type: 3}
+  m_Name: ShotgunShooterConfig
+  m_EditorClassIdentifier: 
+  range: 5.5
+  fireInterval: 0.75
+  damage: 70
+  projectileSpeed: 25
+  projectilePrefab: {fileID: 1132244998647377719, guid: da75552db7a857041b47177dad81ae33,
+    type: 3}
+  pellets: 5
+  spreadAngle: 32
+  spreadJitter: 3
+  shotSounds:
+  - {fileID: 8300000, guid: 339cd1a2a455a5f4c9fa10e018fd7604, type: 3}
+  - {fileID: 8300000, guid: 7fd2a3a15bcc29e4e8b42c2e0153002c, type: 3}
+  - {fileID: 8300000, guid: 4a1d544183c26a24ca97acca13783413, type: 3}
+  shotVolume: 0.6
+  critChance: 0.1
+  critMultiplier: 2.5

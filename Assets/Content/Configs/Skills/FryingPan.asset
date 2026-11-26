@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b67d54729fc894aa57b27a37dbf204, type: 3}
+  m_Name: FryingPan
+  m_EditorClassIdentifier: 
+  displayName: Boomerang Pan
+  summary: The pan flies to an enemy and comes back, hitting everyone on its way.
+  levelDescriptions:
+  - 'Boomerang pan: 140 damage to everyone on the way there and back'
+  - A second pan
+  - Pan damage 210
+  - A third pan
+  - Pan damage 300
+  color: {r: 0.55, g: 0.55, b: 0.62, a: 1}
+  icon: {fileID: 21300000, guid: 273dad9a06daf78499bf82071d50b571, type: 3}
+  weight: 1
+  rivals: []
+  cooldown:
+  - 2.6
+  - 2.6
+  - 2.6
+  - 2.6
+  - 2.6
+  damage:
+  - 140
+  - 140
+  - 210
+  - 210
+  - 300
+  count:
+  - 1
+  - 2
+  - 2
+  - 3
+  - 3
+  spreadAngle: 28
+  range: 7
+  speed: 13
+  prefab: {fileID: 1005512231332138179, guid: b8791b82b71f23b4bae5bfaaed89709c, type: 3}

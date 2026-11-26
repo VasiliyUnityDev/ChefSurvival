@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5764a190f6ee33e4fba0bcc3e312b258, type: 3}
+  m_Name: PepperTurret
+  m_EditorClassIdentifier: 
+  displayName: Crossbow
+  description: Rapidly fires peppers at a single target.
+  levelDescriptions:
+  - 75 damage every 0.8 s, range 9 m
+  - 110 damage every 0.6 s, range 10 m
+  - 160 damage every 0.45 s, range 11 m
+  icon: {fileID: 21300000, guid: 9bd199fd98938234b8c3eacbeaa6cdbd, type: 3}
+  color: {r: 0.9, g: 0.3, b: 0.25, a: 1}
+  prefab: {fileID: 2088348754033364224, guid: 885b7792c1dcfc445bb01250757b9961, type: 3}
+  ruinPrefab: {fileID: 7719709866302248027, guid: 466ff1e2f78a92d42994d550fe216ea7,
+    type: 3}
+  levelCosts: 04000000080000000c000000
+  maxHealth:
+  - 250
+  - 350
+  - 500
+  levels:
+  - {fileID: 11400000, guid: 81424ffda5bcc2347adce0369c3fb31c, type: 2}
+  - {fileID: 11400000, guid: a80ac9710ddbfd7479c86d23d4909fdb, type: 2}
+  - {fileID: 11400000, guid: 7dde9a450d2daf044abf29411caeadb9, type: 2}

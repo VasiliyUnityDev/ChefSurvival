@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1111ae38968853c4ea623ac1465528c2, type: 3}
+  m_Name: KnifeOrbit
+  m_EditorClassIdentifier: 
+  displayName: Knife Whirl
+  summary: Knives spin around the chef for a few seconds and cut everyone nearby
+  levelDescriptions:
+  - 2 knives circle the chef for 4 s, 80 damage per hit
+  - 3 knives
+  - 4 knives
+  - 5 knives
+  - 6 knives
+  color: {r: 0.55, g: 0.78, b: 1, a: 1}
+  icon: {fileID: 21300000, guid: 37146e03a0912944485eee2536ed1784, type: 3}
+  weight: 1
+  rivals: []
+  cooldown:
+  - 5
+  - 5
+  - 5
+  - 5
+  - 5
+  count:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  damage:
+  - 80
+  - 80
+  - 80
+  - 80
+  - 80
+  duration: 4
+  radius: 1.9
+  speed: 300
+  prefab: {fileID: 2668492409853437915, guid: ecbdbeaef57a3fa408b3d8f0b5089ce9, type: 3}

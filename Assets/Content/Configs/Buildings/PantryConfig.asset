@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17fd7d660a7f59d4abdeab5a4a500a01, type: 3}
+  m_Name: PantryConfig
+  m_EditorClassIdentifier: 
+  displayName: Pantry
+  description: The cafe's food is stored here. At night the rats head straight for
+    it - protect the pantry!
+  levelDescriptions:
+  - +3 coins every morning, 1500 HP
+  - +5 coins every morning, 2100 HP
+  - +8 coins every morning, 2800 HP
+  icon: {fileID: 21300000, guid: b67c9f0f1a61dfe439e635acc7799bdb, type: 3}
+  color: {r: 0.72, g: 0.45, b: 0.25, a: 1}
+  prefab: {fileID: 1043912303475732497, guid: 5e236853e5867644c9a39fc07283c54f, type: 3}
+  ruinPrefab: {fileID: 0}
+  levelCosts: 01000000060000000c000000
+  maxHealth:
+  - 1500
+  - 2100
+  - 2800
+  coinsPerMorning: 030000000500000008000000
+  coinPrefab: {fileID: 9121115873880154720, guid: e70b9d4ff1a4ca54b88bde26dd515d66,
+    type: 3}
+  coinPieces: 3
+  dropRadius: 2.8

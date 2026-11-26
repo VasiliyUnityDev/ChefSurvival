@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0880ab53c1334781076a63999347e, type: 3}
+  m_Name: ProgressionConfig
+  m_EditorClassIdentifier: 
+  xpToNextLevel: 0f00000023000000320000004100000050000000
+  xpGrowthAfterTable: 5
+  maxLevel: 6
+  maxSkills: 5
+  choicesPerLevel: 3
+  skillPool:
+  - {fileID: 11400000, guid: e0aa2c32de3b7e041b2c4ed85d8ae430, type: 2}
+  - {fileID: 11400000, guid: a21eba9da9dab1143ae995af2e1e480b, type: 2}
+  - {fileID: 11400000, guid: 32173c3de11881c4b8b1fcc906481b20, type: 2}
+  - {fileID: 11400000, guid: b4cbe422dbe6787488678746b4647b27, type: 2}
+  - {fileID: 11400000, guid: 5ca00ac27e124084a9e5342fabb1ae06, type: 2}
+  - {fileID: 11400000, guid: bb4eb0cc138c6e043be5a23db9dd0f2a, type: 2}
+  - {fileID: 11400000, guid: 89e8995c301e58845b3cf09942b4eba3, type: 2}
+  - {fileID: 11400000, guid: aef7bc30a30d8bc42a71c144702ecaa2, type: 2}
+  - {fileID: 11400000, guid: 5088295269d7bf745bc77c819d31fb10, type: 2}
+  - {fileID: 11400000, guid: f273fee31309e5f4ba5d16e4190cda0e, type: 2}

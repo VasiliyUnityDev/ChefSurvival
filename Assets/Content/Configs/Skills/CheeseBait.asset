@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2309851dc33ea4248b093c7950906ad0, type: 3}
+  m_Name: CheeseBait
+  m_EditorClassIdentifier: 
+  displayName: Cheese Bait
+  summary: 'The chef throws cheese with dynamite: rats rush to it and it explodes'
+  levelDescriptions:
+  - 'Dynamite cheese: lures rats and explodes for 240 area damage'
+  - Bigger blast radius
+  - Blast damage 360
+  - A second bait
+  - Blast damage 520
+  color: {r: 1, g: 0.78, b: 0.22, a: 1}
+  icon: {fileID: 21300000, guid: 8ab9f2763451e9d4a8f155eda148bee7, type: 3}
+  weight: 1
+  rivals: []
+  cooldown:
+  - 6.5
+  - 6.5
+  - 6.5
+  - 6.5
+  - 6.5
+  damage:
+  - 240
+  - 240
+  - 360
+  - 360
+  - 520
+  radius:
+  - 2.6
+  - 3.3
+  - 3.3
+  - 3.3
+  - 3.3
+  count:
+  - 1
+  - 1
+  - 1
+  - 2
+  - 2
+  fuse: 3
+  lureRadius: 7
+  searchRange: 9
+  throwFraction: 0.55
+  throwDistance: {x: 2.5, y: 5}
+  spreadAngle: 40
+  flightTime: 0.5
+  jumpPower: 2
+  prefab: {fileID: 9015782340855991576, guid: c8c12f34aa188044a802ffa829c77c8a, type: 3}
