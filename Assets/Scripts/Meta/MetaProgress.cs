@@ -5,7 +5,7 @@ namespace SurvivalGame.Meta
     /// <summary>Progress between runs (menu coins, chef level), saved in PlayerPrefs.</summary>
     public static class MetaProgress
     {
-        private const string CoinsKey = "meta.coins";
+        private const string DollarsKey = "meta.dollars";
         private const string LevelKey = "meta.level";
         private const string ChaptersKey = "meta.chapters";
         private const string IntroKey = "meta.introSeen";
@@ -42,13 +42,14 @@ namespace SurvivalGame.Meta
             PendingUnlock = chapter + 1;
         }
 
-        public static int Coins => PlayerPrefs.GetInt(CoinsKey, 0);
+        /// <summary>Meta currency (dollars) earned by winning chapters; shown in the menu.</summary>
+        public static int Dollars => PlayerPrefs.GetInt(DollarsKey, 0);
         public static int ChefLevel => PlayerPrefs.GetInt(LevelKey, 1);
 
-        public static void AddCoins(int amount)
+        public static void AddDollars(int amount)
         {
             if (amount <= 0) return;
-            PlayerPrefs.SetInt(CoinsKey, Coins + amount);
+            PlayerPrefs.SetInt(DollarsKey, Dollars + amount);
             PlayerPrefs.Save();
         }
 

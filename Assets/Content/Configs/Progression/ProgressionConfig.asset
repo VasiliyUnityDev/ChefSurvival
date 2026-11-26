@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   xpToNextLevel: 0f00000023000000320000004100000050000000
   xpGrowthAfterTable: 5
-  maxLevel: 6
+  maxLevel: 0
   maxSkills: 5
   choicesPerLevel: 3
   skillPool:

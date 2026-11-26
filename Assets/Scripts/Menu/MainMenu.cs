@@ -28,13 +28,24 @@ namespace SurvivalGame.Menu
         [SerializeField] private CanvasGroup settingsOverlay;
         [SerializeField] private SettingsView settings;
 
+        [Header("Skill catalog")]
+        [SerializeField] private Button kitchenTab;
+        [SerializeField] private RectTransform activeTab;
+        [SerializeField] private Sprite skillCard;
+        [SerializeField] private Sprite skillStar;
+        [SerializeField] private Sprite skillPanel;
+        [SerializeField] private SurvivalGame.Skills.SkillDefinition[] skillDefinitions;
+
+        private SkillCatalogView skillCatalog;
+
         private bool starting;
 
         private void Awake()
         {
             startButton.onClick.AddListener(StartGame);
             chapters.Hint += ShowToast;
-            skillsTab.onClick.AddListener(() => ShowToast("Skills - coming soon"));
+            skillsTab.onClick.AddListener(() => SetSkillsVisible(true));
+            kitchenTab.onClick.AddListener(() => SetSkillsVisible(false));
             settingsTab.onClick.AddListener(OpenSettings);
             settings.Closed += CloseSettings;
             settingsOverlay.gameObject.SetActive(false);
@@ -87,6 +98,15 @@ namespace SurvivalGame.Menu
             toast.alpha = 1f;
             toast.transform.DOPunchScale(Vector3.one * 0.15f, 0.25f, 6, 0.5f).SetLink(toast.gameObject);
             toast.DOFade(0f, 0.4f).SetDelay(1.2f).SetLink(toast.gameObject);
+        }
+
+        private void SetSkillsVisible(bool visible)
+        {
+            if (visible && skillCatalog == null)
+                skillCatalog = new SkillCatalogView((RectTransform)settingsOverlay.transform, toast.font, skillPanel, skillCard, skillStar, skillDefinitions);
+
+            skillCatalog?.SetVisible(visible);
+            activeTab.anchoredPosition = ((RectTransform)(visible ? skillsTab.transform : kitchenTab.transform)).anchoredPosition;
         }
 
         private void OpenSettings()

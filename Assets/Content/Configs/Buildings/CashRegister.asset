@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9c322b770338d74a888cd89a93a20ec, type: 3}
   m_Name: CashRegister
   m_EditorClassIdentifier: 
-  displayName: Cash Register
+  displayName: Food Table
   description: Brings in revenue every morning.
   levelDescriptions:
   - +3 coins every morning

@@ -15,6 +15,8 @@ namespace SurvivalGame.Menu
     public class ChapterSelector : MonoBehaviour
     {
         [SerializeField] private ChapterListConfig config;
+        [Tooltip("TEST: all chapters are open from the start (turn off for release)")]
+        [SerializeField] private bool unlockAllForTesting;
         [SerializeField] private TMP_Text chapterLabel;
         [SerializeField] private TMP_Text titleLabel;
         [SerializeField] private Image diorama;
@@ -31,7 +33,7 @@ namespace SurvivalGame.Menu
         [SerializeField] private Color lockedDiorama = new Color(0.35f, 0.3f, 0.32f);
 
         public int Index { get; private set; }
-        public bool IsLocked => !MetaProgress.IsUnlocked(Index);
+        public bool IsLocked => !unlockAllForTesting && !MetaProgress.IsUnlocked(Index);
         public int Count => config.chapters.Count;
 
         public event Action<string> Hint;

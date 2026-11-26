@@ -1913,7 +1913,9 @@ MonoBehaviour:
   chefRow: {fileID: 293031026}
   skillsRow: {fileID: 1736054660}
   towersRow: {fileID: 1125189927}
-  coinsLabel: {fileID: 1741430443}
+  dollarsLabel: {fileID: 1741430443}
+  dollarsBase: 100
+  dollarsPerNight: 20
   xpLabel: {fileID: 1277790719}
 --- !u!1 &177491549
 GameObject:
@@ -5320,7 +5322,7 @@ GameObject:
   - component: {fileID: 477148524}
   - component: {fileID: 477148523}
   m_Layer: 5
-  m_Name: Coins
+  m_Name: Dollars
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27305,7 +27307,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 60, y: 0}
-  m_SizeDelta: {x: 70, y: 70}
+  m_SizeDelta: {x: 96, y: 96}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1730813398
 MonoBehaviour:
@@ -27327,7 +27329,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a68e84ac2672ba3418ee4892f653258d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2e24317ee1d66cb4fb20b5f20c7c2923, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1

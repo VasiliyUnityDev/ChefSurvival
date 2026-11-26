@@ -14,11 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spawnRadius: 27
   directionSpread: 18
+  emergeDuration: 0.45
+  emergeSmoke: 8
   waves:
   - groups:
     - enemyPrefab: {fileID: 4564253289836816925, guid: 45109250e64ce034daa15ac92cd17433,
         type: 3}
-      count: 57
+      count: 40
       spawnLast: 0
     spawnInterval: 0.55
     batchSize: 2
@@ -27,11 +29,11 @@ MonoBehaviour:
   - groups:
     - enemyPrefab: {fileID: 4564253289836816925, guid: 45109250e64ce034daa15ac92cd17433,
         type: 3}
-      count: 60
+      count: 45
       spawnLast: 0
     - enemyPrefab: {fileID: 221730249603791709, guid: f362f000b81f6b74185b0346ec8a395a,
         type: 3}
-      count: 20
+      count: 12
       spawnLast: 0
     - enemyPrefab: {fileID: 326077663342495941, guid: fd4b057496952604aa3b2a864d9bc71a,
         type: 3}
@@ -44,15 +46,15 @@ MonoBehaviour:
   - groups:
     - enemyPrefab: {fileID: 4564253289836816925, guid: 45109250e64ce034daa15ac92cd17433,
         type: 3}
-      count: 70
+      count: 50
       spawnLast: 0
     - enemyPrefab: {fileID: 221730249603791709, guid: f362f000b81f6b74185b0346ec8a395a,
         type: 3}
-      count: 25
+      count: 16
       spawnLast: 0
     - enemyPrefab: {fileID: 326077663342495941, guid: fd4b057496952604aa3b2a864d9bc71a,
         type: 3}
-      count: 3
+      count: 2
       spawnLast: 0
     - enemyPrefab: {fileID: 326077663342495941, guid: 84110d18846014344aa85f22e4aab6e0,
         type: 3}

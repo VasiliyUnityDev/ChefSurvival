@@ -434,7 +434,7 @@ GameObject:
   - component: {fileID: 211478593}
   - component: {fileID: 211478592}
   m_Layer: 5
-  m_Name: Coins
+  m_Name: Dollars
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1008,6 +1008,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   config: {fileID: 11400000, guid: bc0fafa07b3bfc049834db9c4fb10a80, type: 2}
+  unlockAllForTesting: 0
   chapterLabel: {fileID: 880250799}
   titleLabel: {fileID: 940032428}
   diorama: {fileID: 94702291}
@@ -3429,8 +3430,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -120, y: 0}
-  m_SizeDelta: {x: 118, y: 118}
+  m_AnchoredPosition: {x: -118, y: 4}
+  m_SizeDelta: {x: 130, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1075558372
 MonoBehaviour:
@@ -3452,7 +3453,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a68e84ac2672ba3418ee4892f653258d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2e24317ee1d66cb4fb20b5f20c7c2923, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -4715,6 +4716,24 @@ MonoBehaviour:
   toast: {fileID: 115329929}
   settingsOverlay: {fileID: 888019048}
   settings: {fileID: 1849629897}
+  kitchenTab: {fileID: 1818174288}
+  activeTab: {fileID: 1181725187}
+  skillCard: {fileID: 21300000, guid: 4ba6a41088ba416cbd36cf5d2d94bca4, type: 3}
+  skillStar: {fileID: 21300000, guid: 623445dd9e324f918d5eec232a413f2a, type: 3}
+  skillPanel: {fileID: 21300000, guid: 023ba33306a040ae9710e4274344c333, type: 3}
+  skillDefinitions:
+  - {fileID: 11400000, guid: 89e8995c301e58845b3cf09942b4eba3, type: 2}
+  - {fileID: 11400000, guid: 5ca00ac27e124084a9e5342fabb1ae06, type: 2}
+  - {fileID: 11400000, guid: b4cbe422dbe6787488678746b4647b27, type: 2}
+  - {fileID: 11400000, guid: a21eba9da9dab1143ae995af2e1e480b, type: 2}
+  - {fileID: 11400000, guid: bb4eb0cc138c6e043be5a23db9dd0f2a, type: 2}
+  - {fileID: 11400000, guid: aef7bc30a30d8bc42a71c144702ecaa2, type: 2}
+  - {fileID: 11400000, guid: 32173c3de11881c4b8b1fcc906481b20, type: 2}
+  - {fileID: 11400000, guid: 2521c4706b10fa34386efdc96d244e4d, type: 2}
+  - {fileID: 11400000, guid: 5088295269d7bf745bc77c819d31fb10, type: 2}
+  - {fileID: 11400000, guid: f273fee31309e5f4ba5d16e4190cda0e, type: 2}
+  - {fileID: 11400000, guid: b59515e5a2fcc3744a6e91871f6f711d, type: 2}
+  - {fileID: 11400000, guid: e0aa2c32de3b7e041b2c4ed85d8ae430, type: 2}
 --- !u!4 &1611786785
 Transform:
   m_ObjectHideFlags: 0
@@ -5330,7 +5349,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelLabel: {fileID: 1193004031}
-  coinsLabel: {fileID: 324027862}
+  dollarsLabel: {fileID: 324027862}
 --- !u!1 &2010797545
 GameObject:
   m_ObjectHideFlags: 0
